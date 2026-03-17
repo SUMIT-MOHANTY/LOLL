@@ -1,0 +1,19 @@
+.header {
+  background: #222;
+  color: #fff;
+  padding: 0.5rem;
+}
+.toggle {
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 1.5rem;
+}
+.menu {
+  display: flex;
+  flex-direction: column;
+}
+.menu a {
+  color: #fff;
+  padding: 0.5rem 0;
+}
